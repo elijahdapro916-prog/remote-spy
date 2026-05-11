@@ -1153,9 +1153,9 @@ local function MainWindow()\
 \9\9\9\9onClose = function()\
 \9\9\9\9\9return dispatch(activateAction(\"close\"))\
 \9\9\9\9end,\
-\9\9\9\9caption = '<font color=\"#FFFFFF\">RemoteSpy</font>    <font color=\"#B2B2B2\">' .. (\"0.2.0-alpha\" .. \"</font>\"),\
+\9\9\9\9caption = '<font color=\"#b603fc\">Elis Modified Remote Spy</font>    <font color=\"#b603fc\">' .. (\"6.7.0-alpha\" .. \"</font>\"),\
 \9\9\9\9captionTransparency = 0.1,\
-\9\9\9\9icon = \"rbxassetid://9886981409\",\
+\9\9\9\9icon = \"rbxassetid://137248054276260\",\
 \9\9\9}),\
 \9\9\9Roact.createElement(Window.Resize, {\
 \9\9\9\9minSize = Vector2.new(650, 450),\
